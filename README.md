@@ -110,7 +110,7 @@ The objective of this project is to analyze sales performance, customer ratings,
 
 
 
-If you found this project useful, feel free to contact me via email: nlokithareddy226@gmail.com .
+If you found this project useful, feel free to ⭐ the repository and if any queries contact me via email: nlokithareddy226@gmail.com .
 
 ---
 
