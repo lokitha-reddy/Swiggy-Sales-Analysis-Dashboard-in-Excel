@@ -44,7 +44,7 @@ The objective of this project is to analyze sales performance, customer ratings,
 ## 📷 Dashboard Preview
 
 <p align="center">
-  <img src="https://github.com/sanjayanalytics/Swiggy-Sales-Analysis-Dashboard-in-Excel/blob/5585df367dfcee5280cb60e8b3af5398b364bc68/Swiggy%20Sales%20Analysis%20Dashboard%20in%20Excel%20Final.png" width="900">
+  <img src="https://github.com/lokitha-reddy/Swiggy-Sales-Analysis-Dashboard-in-Excel/blob/main/Swiggy%20Dashboard%20screenshot.png" width="900">
 </p>
 
 ---
